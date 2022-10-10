@@ -14,9 +14,9 @@ azioncli webapp init [flags]
 
 ```
 $ azioncli init --help
-$ azioncli init --name "thisisatest" --type javascript
-$ azioncli init --name "thisisatest" --type flareact
-$ azioncli init --name "thisisatest" --type nextjs
+$ azioncli webapp init --name "thisisatest" --type javascript
+$ azioncli webapp init --name "thisisatest" --type flareact
+$ azioncli webapp init --name "thisisatest" --type nextjs
 
 ```
 

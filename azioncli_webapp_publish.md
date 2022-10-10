@@ -14,7 +14,6 @@ azioncli webapp publish [flags]
 
 ```
 $ azioncli webapp publish --help
-$ azioncli webapp publish --yes
 
 ```
 
