@@ -15,7 +15,7 @@ Linux
 git clone https://github.com/zsh-users/zsh-autosuggestions \${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
 ```
 
-### **Installing autocomplete for azioncli only**
+### **Installing autocomplete for azion cli only**
 ----
 
 ### **MacOs** / **Linux**
@@ -26,10 +26,10 @@ echo "autoload -U compinit; compinit" >> ~/.zshrc
 ```
 Then run
 ```shell
-echo "source <(azioncli completion zsh); compdef _azioncli azioncli" >> ~/.zshrc
+echo "source <(azion completion zsh); compdef _azion azion" >> ~/.zshrc
 ```
 
-If you uninstall azioncli, please edit your `~/.zshrc` file and remove the line `source <(azioncli completion zsh); compdef _azioncli azioncli`
+If you uninstall azion cli, please edit your `~/.zshrc` file and remove the line `source <(azion completion zsh); compdef _azion azion`
 
 
 ### **Installing autocomplete globally**
@@ -64,7 +64,7 @@ plugins=(zsh-autosuggestions)
 If you have other plugins, just add zsh-zutosuggestions to the end.
 
 
-> Whether you chose to activate autocomplete globally or for azioncli only, the steps of each section should only be run once. After that, autocomplete will work every time you open a new terminal.
+> Whether you chose to activate autocomplete globally or for azion cli only, the steps of each section should only be run once. After that, autocomplete will work every time you open a new terminal.
 
 ## Dependencies bash
 
@@ -94,15 +94,15 @@ Alpine
 apk add bash-completion
 ```
 
-### **Installing autocomplete for azioncli only**
+### **Installing autocomplete for azion cli only**
 ----
 ### **MacOs** / **Linux**
 
 Run
 ```shell
-echo "source <(azioncli completion bash)" >> ~/.bashrc 
+echo "source <(azion completion bash)" >> ~/.bashrc 
 ```
-If you uninstall azioncli, please edit your `~/.bashrc` file and remove the line `source <(azioncli completion bash)`
+If you uninstall azion cli, please edit your `~/.bashrc` file and remove the line `source <(azion completion bash)`
 
 ### **Installing autocomplete globally**
 ----
@@ -122,11 +122,11 @@ echo "source /etc/profile.d/bash_completion.sh" >> ~/.bashrc
 ```
 ----
 
-> Whether you chose to activate autocomplete globally or for azioncli only, the steps of each section should only be run once. After that, autocomplete will work every time you open a new terminal.
+> Whether you chose to activate autocomplete globally or for azion cli only, the steps of each section should only be run once. After that, autocomplete will work every time you open a new terminal.
 
 ## Dependencies fish
 Run the command below once
 ```shell
-echo "azioncli completion fish | source" >> ~/.config/fish/config.fish
+echo "azion completion fish | source" >> ~/.config/fish/config.fish
 ```
-If you uninstall azioncli, please edit your `~/.config/fish/config.fish` file and remove the line `azioncli completion fish | source`
+If you uninstall azion cli, please edit your `~/.config/fish/config.fish` file and remove the line `azion completion fish | source`
