@@ -1,10 +1,10 @@
 ## azion create edge-application
 
-Creates an edge application on Azion's platform
+Creates an Application
 
 ### Synopsis
 
-Creates an edge application without the need to manage infrastructure or security
+Creates an Application without the need to manage infrastructure or security
 
 ```
 azion create edge-application [flags]
@@ -13,11 +13,11 @@ azion create edge-application [flags]
 ### Examples
 
 ```
-$ azion create edge-applications --name "naruno"
-$ azion create edge-applications --in create.json
-$ json example "create.json": 
+$ azion create edge-application --name "naruno"
+$ azion create edge-application --file create.json
+$ json example to be used with '--file flag' "create.json": 
 {
-    "name": "New Edge Application",
+    "name": "New Application",
     "delivery_protocol": "http",
     "origin_type": "single_origin",
     "address": "www.new.api",
@@ -35,22 +35,23 @@ $ json example "create.json":
 
 ```
       --address string                           Specify the address of a resource or server.
-      --browser-cache-settings honor             Configures the amount of time that content is cached in the user’s browser. Possible values: honor or `override`
+      --browser-cache-settings string            Configures the amount of time that content is cached in the user’s browser. Possible values: 'honor' or 'override'
       --browser-cache-settings-maximum-ttl int   Defines the maximum time to live (TTL) of cached resources in the browser. It can be used to set a time limit for how long resources can be cached in the browser.
-      --cdn-cache-settings honor                 Configures how Azion caches the content at the edge. Possible values: honor or `override`
-      --cdn-cache-settings-maximum-ttl int       Defines the maximum time to live (TTL) of cached resources in the CDN. It can be used to set a time limit for how long resources can be cached on the CDN servers.
-      --debug-rules string                       Allows you to check whether rules or rule sets created using the Rules Engine module for Edge Application and Edge Firewall have been successfully executed in your application
-      --delivery-protocol string                 Specify whether the data should be delivered via HTTP, HTTPS, FTP or another communication protocol.
-  -h, --help                                     Displays more information about the edge_application command
+      --cdn-cache-settings string                Configures how Azion caches the content at the edge. Possible values: 'honor' or 'override'
+      --cdn-cache-settings-maximum-ttl int       Defines the maximum time to live (TTL) of cached resources in the Application. It can be used to set a time limit for how long resources can be cached on the Application servers.
+      --debug-rules string                       Allows you to check whether rules created using Rules Engine for Application have been successfully executed in your application
+      --delivery-protocol string                 Specify whether the data should be delivered via HTTP or HTTPS.
+      --file string                              Path to a JSON file containing the attributes of the Application being created; you can use - for reading from stdin
+  -h, --help                                     Displays more information about the create application command
       --host-header string                       Flag to customize your host headers
-      --http-port string                         Flag to set your HTTP port custom
+      --http-port string                         Flag to set the HTTP port or ports your application will use. 80 as default.
       --http3 string                             Flag to enable HTTP3
-      --in string                                Path to a JSON file containing the attributes of the edge application being created; you can use - for reading from stdin
-      --name string                              Edge application's name
-      --origin-protocol-policy preserve          Type of connection between the edge nodes and your origin. Possible values: preserve, `http` or `https`
-      --origin-type single_origin                Type of the origin. Possible values: single_origin(default value), `load_balancer` or `live_ingest`.
-      --supported-ciphers string                 Determines which cryptographic algorithms will be used in the TLS connections of your edge application
-      --websocket string                         Allows you to establish the WebSocket communication protocol between your origin and your users under the reverse proxy architecture.
+      --https-port string                        Flag to set the HTTPs port or ports your application will use. 443 as default.
+      --name string                              Application's name
+      --origin-protocol-policy string            Type of connection between the edge nodes and your Origin. Possible values: 'preserve', 'http' or 'https'
+      --origin-type string                       Type of the Origin. Possible values: 'single_origin'(default value), 'load_balancer' or 'live_ingest'.
+      --supported-ciphers string                 Determines which cryptographic algorithms will be used in the TLS connections of your Application
+      --websocket string                         Allows you to establish the WebSocket communication protocol between your Origin and your users under the reverse proxy architecture.
 ```
 
 ### Options inherited from parent commands
@@ -58,14 +59,18 @@ $ json example "create.json":
 ```
   -c, --config string      Sets the Azion configuration folder for the current command only, without changing persistent settings.
   -d, --debug              Displays log at a debug level
-  -l, --log-level string   Displays log at a debug level (default "info")
+      --format string      Changes the output format passing the json value to the flag
+  -l, --log-level string   Set the logging level, "debug", "info", or "error". (default "info")
+      --no-color           Changes the output format passing the json value to the flag
+      --out string         Exports the output to the given <file_path/file_name.ext>
   -s, --silent             Silences log completely; mostly used for automation purposes
-  -t, --token string       Saves a given personal token locally to authorize CLI commands
+      --timeout int        Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
+  -t, --token string       Saves a given Personal Token locally to authorize CLI commands
   -y, --yes                Answers all yes/no interactions automatically with yes
 ```
 
 ### SEE ALSO
 
-* [azion create](azion_create)	 - Creates a new resource on the Azion Edge Platform
+* [azion create](azion_create)	 - Creates a new resource
 
-###### Auto generated by spf13/cobra on 24-Oct-2023
+###### Auto generated by spf13/cobra on 21-Sep-2026

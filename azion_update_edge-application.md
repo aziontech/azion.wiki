@@ -1,45 +1,43 @@
 ## azion update edge-application
 
-Modifies an edge application
+Updates an Application
 
 ### Synopsis
 
-Modifies an edge application's name, activity status, and other attributes based on the given ID
+Modifies an Application's name, activity status, and other attributes based on the given ID
 
 ```
-azion update edge-application --id <application_id> [flags]
+azion update edge-application [flags]
 ```
 
 ### Examples
 
 ```
-$ azion update edge-application --id 1234 --name 'Hello'
-$ azion update edge-application --id 9123 --active true
-$ azion update edge-application --id 9123 --active false
-$ azion update edge-application --in "update.json"
+$ azion update edge-application --application-id 1234 --name 'Hello'
+$ azion update edge-application --file "update.json"
       
 ```
 
 ### Options
 
 ```
-      --application-acceleration string   Whether the edge application has Application Acceleration active or not
-      --delivery-protocol string          The edge application's Delivery Protocol
-      --device-detection string           Whether the edge application has Device Detection active or not
-      --edge-firewall string              Whether the edge application has Edge Firewall active or not
-      --edge-functions string             Whether the edge application has Edge Functions active or not
-  -h, --help                              Displays more information about the update subcommand
-      --http-port int                     The edge application's Http Port (default 80)
-      --https-port int                    The edge application's Https Port (default 443)
-      --id int                            The edge application's id
-      --image-optimization string         Whether the edge application has Image Optimization active or not
-      --in string                         Given path and JSON file to automatically update the edge application attributes; you can use - for reading from stdin
-      --l2-caching string                 Whether the edge application has L2 Caching active or not
-      --load-balancer string              Whether the edge application has Load Balancer active or not
-      --min-tsl-ver string                The edge application's Minimum Tls Version
-      --name string                       The edge application's name
-      --raw-logs string                   Whether the edge application has Raw Logs active or not
-      --webapp-firewall string            Whether the edge application has Web Application Firewall active or not
+      --application-acceleration string   Whether the Application has Application Acceleration active or not
+      --application-id int                The Application's id
+      --delivery-protocol string          Specify whether the data should be delivered via HTTP or HTTPS.
+      --device-detection string           Whether the Application has Device Detection active or not
+      --edge-firewall string              Whether the Application has Firewall active or not
+      --edge-functions string             Whether the Application has Functions active or not
+      --file string                       Given path and JSON file to automatically update the Application attributes; you can use - for reading from stdin
+  -h, --help                              Displays more information about the update application command
+      --http-port int                     Flag to set the HTTP port or ports your application will use. 80 as default. (default 80)
+      --https-port int                    Flag to set the HTTPs port or ports your application will use. 443 as default. (default 443)
+      --image-optimization string         Whether the Application has Image Optimization active or not
+      --l2-caching string                 Whether the Application has L2 Caching active or not
+      --load-balancer string              Whether the Application has Load Balancer active or not
+      --min-tsl-ver string                The Application's Minimum Tls Version
+      --name string                       The Application's name
+      --raw-logs string                   Whether the Application has Raw Logs active or not
+      --webapp-firewall string            Whether the Application has Web Application Firewall active or not
 ```
 
 ### Options inherited from parent commands
@@ -47,9 +45,13 @@ $ azion update edge-application --in "update.json"
 ```
   -c, --config string      Sets the Azion configuration folder for the current command only, without changing persistent settings.
   -d, --debug              Displays log at a debug level
-  -l, --log-level string   Displays log at a debug level (default "info")
+      --format string      Changes the output format passing the json value to the flag
+  -l, --log-level string   Set the logging level, "debug", "info", or "error". (default "info")
+      --no-color           Changes the output format passing the json value to the flag
+      --out string         Exports the output to the given <file_path/file_name.ext>
   -s, --silent             Silences log completely; mostly used for automation purposes
-  -t, --token string       Saves a given personal token locally to authorize CLI commands
+      --timeout int        Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
+  -t, --token string       Saves a given Personal Token locally to authorize CLI commands
   -y, --yes                Answers all yes/no interactions automatically with yes
 ```
 
@@ -57,4 +59,4 @@ $ azion update edge-application --in "update.json"
 
 * [azion update](azion_update)	 - Modifies or changes single or multiple configurations of existing services or resources on Azion
 
-###### Auto generated by spf13/cobra on 24-Oct-2023
+###### Auto generated by spf13/cobra on 21-Sep-2026
