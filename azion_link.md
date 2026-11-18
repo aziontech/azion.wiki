@@ -17,8 +17,7 @@ $ azion link
 $ azion link --help
 $ azion link --name "thisisatest" --preset hexo
 $ azion link --preset astro
-$ azion link --name "thisisatest" --preset nextjs
-$ azion link --name "thisisatest" --preset static
+$ azion link --name "thisisatest" --preset eleventy
 
 ```
 
