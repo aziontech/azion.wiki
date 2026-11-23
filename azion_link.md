@@ -4,7 +4,8 @@ Creates configuration used to build and deploy applications on Azion
 
 ### Synopsis
 
-Defines primary parameters based on a given name and application preset to link a Project to an Azion Application
+Defines primary parameters based on a given name and application preset to link a Project to an Azion Application.
+It can also add the folders the Azion CLI generates to .gitignore and create a GitHub Actions workflow at .github/workflows/azion-deploy.yml. It only does so when you answer yes to the questions, which default to no
 
 ```
 azion link [flags]
@@ -25,7 +26,7 @@ $ azion link --name "thisisatest" --preset eleventy
 
 ```
       --alias-env                If sent, the --alias-env option is forwarded to Bundler during the build phase
-      --auto                     If sent, the entire flow of the command will be run without interruptions
+      --auto                     If sent, the entire flow of the command will be run without interruptions. Each question takes its default answer, so .gitignore is not changed and no GitHub Actions workflow is created
       --config-dir string        Relative path to where your custom azion.json and args.json files are stored (default "azion")
   -h, --help                     help for link
       --local                    Runs the entire build and deploy process locally. Use this flag when deploying your project from this command
