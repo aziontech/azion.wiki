@@ -14,6 +14,7 @@ azion dev [flags]
 
 ```
 $ azion dev
+$ azion dev --config-dir ./my-config
 $ azion dev --help
 
 ```
@@ -21,6 +22,7 @@ $ azion dev --help
 ### Options
 
 ```
+      --config-dir string                   Relative path to where your custom args.json file is stored. If not sent, azion/args.json is used
       --config-file string                  Path to the azion.config file to use. If not sent, the azion.config.* file in the current directory is used
   -h, --help[=true|false]                   Displays more information about the dev command
       --port int                            Indicates which port to use when starting localhost environment
