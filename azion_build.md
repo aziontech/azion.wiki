@@ -20,30 +20,30 @@ $ azion build
 ### Options
 
 ```
-      --alias-env                   If sent, the --alias-env option is forwarded to Bundler during the build phase
-      --config-dir string           Relative path to where your custom azion.json and args.json files are stored (default "azion")
-      --config-file string          Path to the azion.config file to use. If not sent, the azion.config.* file in the current directory is used
-      --entry string                Code entrypoint; (default: ./main.js)
-  -h, --help                        Displays more information about the build command
-      --preset string               The Application's preset; Inform this flag if you wish to change the project's preset during build
-      --skip-framework-build        Indicates whether to bypass the framework build phase before executing 'azion build'.
-      --use-node-polyfills string   Use node polyfills in build
-      --use-own-worker string       Indicates that the constructed code inserts its own worker expression, such as addEventListener("fetch") or similar, without the need to inject a provider
+      --alias-env[=true|false]              If sent, the --alias-env option is forwarded to Bundler during the build phase
+      --config-dir string                   Relative path to where your custom azion.json and args.json files are stored (default "azion")
+      --config-file string                  Path to the azion.config file to use. If not sent, the azion.config.* file in the current directory is used
+      --entry string                        Code entrypoint; (default: ./main.js)
+  -h, --help[=true|false]                   Displays more information about the build command
+      --preset string                       The Application's preset; Inform this flag if you wish to change the project's preset during build
+      --skip-framework-build[=true|false]   Indicates whether to bypass the framework build phase before executing 'azion build'.
+      --use-node-polyfills string           Use node polyfills in build
+      --use-own-worker string               Indicates that the constructed code inserts its own worker expression, such as addEventListener("fetch") or similar, without the need to inject a provider
 ```
 
 ### Options inherited from parent commands
 
 ```
-  -c, --config string      Sets the Azion configuration folder for the current command only, without changing persistent settings.
-  -d, --debug              Displays log at a debug level
-      --format string      Changes the output format passing the json value to the flag
-  -l, --log-level string   Set the logging level, "debug", "info", or "error". (default "info")
-      --no-color           Changes the output format passing the json value to the flag
-      --out string         Exports the output to the given <file_path/file_name.ext>
-  -s, --silent             Silences log completely; mostly used for automation purposes
-      --timeout int        Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
-  -t, --token string       Saves a given Personal Token locally to authorize CLI commands
-  -y, --yes                Answers all yes/no interactions automatically with yes
+  -c, --config string           Sets the Azion configuration folder for the current command only, without changing persistent settings.
+  -d, --debug[=true|false]      Displays log at a debug level
+      --format string           Changes the output format passing the json value to the flag
+  -l, --log-level string        Set the logging level, "debug", "info", or "error". (default "info")
+      --no-color[=true|false]   Changes the output format passing the json value to the flag
+      --out string              Exports the output to the given <file_path/file_name.ext>
+  -s, --silent[=true|false]     Silences log completely; mostly used for automation purposes
+      --timeout int             Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
+  -t, --token string            Saves a given Personal Token locally to authorize CLI commands
+  -y, --yes[=true|false]        Answers all yes/no interactions automatically with yes
 ```
 
 ### SEE ALSO

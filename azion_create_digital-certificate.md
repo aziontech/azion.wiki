@@ -29,7 +29,7 @@ $ azion create digital-certificate --file "create.json"
       --challenge string           Method used to solve the ACME challenge (dns or http)
       --common-name string         Common Name (CN) of the certificate being requested
       --file string                Path to a JSON file containing the attributes of the Digital Certificate being created; you can use - for reading from stdin
-  -h, --help                       Displays more information about the create digital-certificate command
+  -h, --help[=true|false]          Displays more information about the create digital-certificate command
       --key-algorithm string       Key algorithm used to generate the certificate (rsa_2048, rsa_4096, or ecc_384)
       --name string                Digital Certificate's name
       --private-key string         Path to the file containing the private key (PEM format)
@@ -38,16 +38,16 @@ $ azion create digital-certificate --file "create.json"
 ### Options inherited from parent commands
 
 ```
-  -c, --config string      Sets the Azion configuration folder for the current command only, without changing persistent settings.
-  -d, --debug              Displays log at a debug level
-      --format string      Changes the output format passing the json value to the flag
-  -l, --log-level string   Set the logging level, "debug", "info", or "error". (default "info")
-      --no-color           Changes the output format passing the json value to the flag
-      --out string         Exports the output to the given <file_path/file_name.ext>
-  -s, --silent             Silences log completely; mostly used for automation purposes
-      --timeout int        Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
-  -t, --token string       Saves a given Personal Token locally to authorize CLI commands
-  -y, --yes                Answers all yes/no interactions automatically with yes
+  -c, --config string           Sets the Azion configuration folder for the current command only, without changing persistent settings.
+  -d, --debug[=true|false]      Displays log at a debug level
+      --format string           Changes the output format passing the json value to the flag
+  -l, --log-level string        Set the logging level, "debug", "info", or "error". (default "info")
+      --no-color[=true|false]   Changes the output format passing the json value to the flag
+      --out string              Exports the output to the given <file_path/file_name.ext>
+  -s, --silent[=true|false]     Silences log completely; mostly used for automation purposes
+      --timeout int             Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
+  -t, --token string            Saves a given Personal Token locally to authorize CLI commands
+  -y, --yes[=true|false]        Answers all yes/no interactions automatically with yes
 ```
 
 ### SEE ALSO

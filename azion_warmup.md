@@ -22,7 +22,7 @@ $ azion warmup --url "https://example.com/blog" --max-urls 500 --max-concurrent 
 ### Options
 
 ```
-  -h, --help                 Displays more information about the warmup command
+  -h, --help[=true|false]    Displays more information about the warmup command
       --max-concurrent int   Maximum number of concurrent requests (default: 2) (default 2)
       --max-urls int         Maximum number of URLs to process (default: 1500) (default 1500)
       --timeout int          Timeout in milliseconds for each request (default: 8000) (default 8000)
@@ -32,15 +32,15 @@ $ azion warmup --url "https://example.com/blog" --max-urls 500 --max-concurrent 
 ### Options inherited from parent commands
 
 ```
-  -c, --config string      Sets the Azion configuration folder for the current command only, without changing persistent settings.
-  -d, --debug              Displays log at a debug level
-      --format string      Changes the output format passing the json value to the flag
-  -l, --log-level string   Set the logging level, "debug", "info", or "error". (default "info")
-      --no-color           Changes the output format passing the json value to the flag
-      --out string         Exports the output to the given <file_path/file_name.ext>
-  -s, --silent             Silences log completely; mostly used for automation purposes
-  -t, --token string       Saves a given Personal Token locally to authorize CLI commands
-  -y, --yes                Answers all yes/no interactions automatically with yes
+  -c, --config string           Sets the Azion configuration folder for the current command only, without changing persistent settings.
+  -d, --debug[=true|false]      Displays log at a debug level
+      --format string           Changes the output format passing the json value to the flag
+  -l, --log-level string        Set the logging level, "debug", "info", or "error". (default "info")
+      --no-color[=true|false]   Changes the output format passing the json value to the flag
+      --out string              Exports the output to the given <file_path/file_name.ext>
+  -s, --silent[=true|false]     Silences log completely; mostly used for automation purposes
+  -t, --token string            Saves a given Personal Token locally to authorize CLI commands
+  -y, --yes[=true|false]        Answers all yes/no interactions automatically with yes
 ```
 
 ### SEE ALSO

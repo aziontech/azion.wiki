@@ -22,27 +22,27 @@ $ azion update workload --file "update.json"
 ### Options
 
 ```
-      --active string     Whether the Workload should be active or not (default "true")
-      --domains strings   List of domains
-      --file string       Given path and JSON file to automatically update the Workload attributes; you can use - for reading from stdin
-  -h, --help              Displays more information about the 'update workload' command
-      --name string       The Workload's name
-      --workload-id int   Unique identifier of the Workload
+      --active string       Whether the Workload should be active or not (default "true")
+      --domains strings     List of domains
+      --file string         Given path and JSON file to automatically update the Workload attributes; you can use - for reading from stdin
+  -h, --help[=true|false]   Displays more information about the 'update workload' command
+      --name string         The Workload's name
+      --workload-id int     Unique identifier of the Workload
 ```
 
 ### Options inherited from parent commands
 
 ```
-  -c, --config string      Sets the Azion configuration folder for the current command only, without changing persistent settings.
-  -d, --debug              Displays log at a debug level
-      --format string      Changes the output format passing the json value to the flag
-  -l, --log-level string   Set the logging level, "debug", "info", or "error". (default "info")
-      --no-color           Changes the output format passing the json value to the flag
-      --out string         Exports the output to the given <file_path/file_name.ext>
-  -s, --silent             Silences log completely; mostly used for automation purposes
-      --timeout int        Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
-  -t, --token string       Saves a given Personal Token locally to authorize CLI commands
-  -y, --yes                Answers all yes/no interactions automatically with yes
+  -c, --config string           Sets the Azion configuration folder for the current command only, without changing persistent settings.
+  -d, --debug[=true|false]      Displays log at a debug level
+      --format string           Changes the output format passing the json value to the flag
+  -l, --log-level string        Set the logging level, "debug", "info", or "error". (default "info")
+      --no-color[=true|false]   Changes the output format passing the json value to the flag
+      --out string              Exports the output to the given <file_path/file_name.ext>
+  -s, --silent[=true|false]     Silences log completely; mostly used for automation purposes
+      --timeout int             Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
+  -t, --token string            Saves a given Personal Token locally to authorize CLI commands
+  -y, --yes[=true|false]        Answers all yes/no interactions automatically with yes
 ```
 
 ### SEE ALSO
