@@ -15,6 +15,7 @@ azion update waf-exceptions [flags]
 ```
 $ azion update waf-exceptions --waf-id 1234 --exception-id 4321 --name "My Exception"
 $ azion update waf-exceptions --waf-id 1234 --exception-id 4321 --name "My Exception" --active true
+$ azion update waf-exceptions --waf-id 1234 --exception-id 4321 --conditions '[{"match":"any_url"}]'
 $ azion update waf-exceptions --waf-id 1234 --exception-id 4321 --file "update.json"
 
 ```
@@ -23,7 +24,7 @@ $ azion update waf-exceptions --waf-id 1234 --exception-id 4321 --file "update.j
 
 ```
       --active string       Whether the WAF Exception is active or not (default "true")
-      --conditions string   The conditions for the WAF Exception (JSON format)
+      --conditions string   The conditions for the WAF Exception, as a JSON array (e.g. '[{"match":"specific_query_string_name","name":"q"}]')
       --exception-id int    Unique identifier of the WAF Exception
       --file string         Path to a JSON file containing the attributes that will be updated; you can use - for reading from stdin
   -h, --help[=true|false]   Displays more information about the update waf-exceptions command

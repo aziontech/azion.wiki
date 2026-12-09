@@ -13,8 +13,9 @@ azion create waf-exceptions [flags]
 ### Examples
 
 ```
-$ azion create waf-exceptions --name "My Exception" --waf-id 1234
-$ azion create waf-exceptions --name "My Exception" --waf-id 1234 --rule-id 1000
+$ azion create waf-exceptions
+$ azion create waf-exceptions --name "My Exception" --waf-id 1234 --conditions '[{"match":"any_url"}]'
+$ azion create waf-exceptions --name "My Exception" --waf-id 1234 --rule-id 1000 --conditions '[{"match":"specific_query_string_name","name":"q"}]'
 $ azion create waf-exceptions --file "create.json" --waf-id 1234
 
 ```
@@ -23,7 +24,7 @@ $ azion create waf-exceptions --file "create.json" --waf-id 1234
 
 ```
       --active string       Whether the WAF Exception is active or not (default "true")
-      --conditions string   The conditions for the WAF Exception (JSON format)
+      --conditions string   The conditions for the WAF Exception, as a JSON array (e.g. '[{"match":"specific_query_string_name","name":"q"}]')
       --file string         Path to a JSON file containing the attributes; you can use - for reading from stdin
   -h, --help[=true|false]   Displays more information about the create waf-exception command
       --name string         The WAF Exception's name
