@@ -22,7 +22,7 @@ $ azion delete application --cascade
 
 ```
       --application-id int     Unique identifier of the Application
-      --cascade[=true|false]   Deletes all resources created through the 'azion deploy' command (default true)
+      --cascade[=true|false]   Deletes all resources created through the 'azion deploy' command
       --config-dir string      Relative path to where your custom azion.json and args.json files are stored (default "azion")
   -h, --help[=true|false]      Displays more information about the delete application command
 ```
