@@ -16,6 +16,7 @@ azion init [flags]
 $ azion init
 $ azion init --help
 $ azion init --name testproject
+$ azion init --name testproject --preset Astro --template "Astro Basics" --auto
 ```
 
 ### Options
@@ -28,8 +29,10 @@ $ azion init --name testproject
       --local[=true|false]                  Runs the entire build and deploy process locally. Use this flag when deploying your project from this command
       --name string                         The Application's name
       --package-manager string              Specify the package manager to use (e.g., npm, yarn, pnpm)
+      --preset string                       The preset to use, as listed by the preset prompt (e.g., Astro). Required by --auto
       --skip-framework-build[=true|false]   Indicates whether to bypass the framework build phase before executing 'azion build'
       --sync[=true|false]                   Synchronizes the local azion.json file with remote resources. Use this flag when deploying your project from this command
+      --template string                     The template to use, as listed by the template prompt (e.g., 'Astro Basics'). Required by --auto when the preset has more than one template
 ```
 
 ### Options inherited from parent commands
