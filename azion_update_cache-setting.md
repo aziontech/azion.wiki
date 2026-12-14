@@ -22,8 +22,9 @@ $ azion update cache-setting --application-id 1673635839 --cache-setting-id 1231
 
 ```
       --application-id int                  Unique identifier for an Application
+      --browser-cache-behavior string       Configures how the browser handles cached content: 'honor' or 'override' (default "honor")
       --browser-cache-max-age int           Defines how long content is cached by the web browser before it expires
-      --browser-cache-settings string       Configures the amount of time that the content is cached in the web browser (default "honor")
+      --browser-cache-settings string       Deprecated: use --browser-cache-behavior instead (default "honor")
       --cache-by-cookies string             Whether cache by cookies is active or not (default "ignore")
       --cache-by-query-string string        Defines how you want the content to be cached according to variations of Query String in your URLs (default "ignore")
       --cache-setting-id int                Unique identifier for an Cache Setting
@@ -40,11 +41,11 @@ $ azion update cache-setting --application-id 1673635839 --cache-setting-id 1231
 ### Options inherited from parent commands
 
 ```
-  -c, --config string           Sets the Azion configuration folder for the current command only, without changing persistent settings.
+  -c, --config string           Path to a .toml settings file (e.g. ./my-config/settings.toml); its folder is used as the Azion configuration folder for the current command only, without changing persistent settings.
   -d, --debug[=true|false]      Displays log at a debug level
       --format string           Changes the output format passing the json value to the flag
   -l, --log-level string        Set the logging level, "debug", "info", or "error". (default "info")
-      --no-color[=true|false]   Changes the output format passing the json value to the flag
+      --no-color[=true|false]   Disables colors in the output
       --out string              Exports the output to the given <file_path/file_name.ext>
   -s, --silent[=true|false]     Silences log completely; mostly used for automation purposes
       --timeout int             Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)

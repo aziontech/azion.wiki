@@ -39,11 +39,11 @@ $ "create.json" example:
 ### Options inherited from parent commands
 
 ```
-  -c, --config string           Sets the Azion configuration folder for the current command only, without changing persistent settings.
+  -c, --config string           Path to a .toml settings file (e.g. ./my-config/settings.toml); its folder is used as the Azion configuration folder for the current command only, without changing persistent settings.
   -d, --debug[=true|false]      Displays log at a debug level
       --format string           Changes the output format passing the json value to the flag
   -l, --log-level string        Set the logging level, "debug", "info", or "error". (default "info")
-      --no-color[=true|false]   Changes the output format passing the json value to the flag
+      --no-color[=true|false]   Disables colors in the output
       --out string              Exports the output to the given <file_path/file_name.ext>
   -s, --silent[=true|false]     Silences log completely; mostly used for automation purposes
       --timeout int             Defines how much time in seconds the CLI will wait before timing out from the HTTP connection (default 50)
