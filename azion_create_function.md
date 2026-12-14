@@ -25,7 +25,7 @@ $ azion create function --file "create.json"
       --active string                  Whether the function is active or not
       --args string                    Path to the function's arguments JSON file
       --code string                    Path to the function's code
-      --execution-environment string   The function's execution environment: 'application' or 'firewall'
+      --execution-environment string   Either 'edge_application' or 'edge_firewall'
       --file string                    Given file path to create a function; you can use - for reading from stdin
   -h, --help[=true|false]              Displays more information about the create function command
       --name string                    The function's name

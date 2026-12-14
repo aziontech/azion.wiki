@@ -27,7 +27,7 @@ $ azion update function --file "update.json"
       --active string                  Whether the function should be active or not
       --args string                    Path and name of the JSON file containing the function's arguments
       --code string                    Path and name to the file containing the function's code
-      --execution-environment string   The function's execution environment: 'application' or 'firewall'
+      --execution-environment string   Either 'edge_application' or 'edge_firewall'
       --file string                    Given path and JSON file to automatically update the function attributes; you can use - for reading from stdin
       --function-id int                Unique identifier of the function
   -h, --help[=true|false]              Displays more information about the update function command
