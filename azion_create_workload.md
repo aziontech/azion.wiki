@@ -23,7 +23,7 @@ $ azion create workload --file "create.json"
 
 ```
       --active string       Whether the Workload is active or not (default "true")
-      --file string         Path to a JSON file containing the attributes that will be updated; you can use - for reading from stdin
+      --file string         Path to a JSON file containing the attributes of the Workload being created; you can use - for reading from stdin
   -h, --help[=true|false]   Displays more information about the create workload command
       --name string         The Workload's name
 ```
